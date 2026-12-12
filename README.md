@@ -4,7 +4,7 @@ A Python project that turns the annual reports (10-K filings) of **Microsoft, Ap
 
 Built for the **BCG GenAI Job Simulation on Forage** (fictional client: Global Finance Corp.).
 
-![Chatbot demo](images/chatbot_demo_combined.png)
+
 
 ## Project structure
 
