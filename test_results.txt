@@ -1,0 +1,74 @@
+[PASS] You: 'What is the total revenue?'
+       Bot: Microsoft's total revenue in FY2025 stood at $281.7B.
+Tesla's total revenue in FY2025 stood at $94.8B.
+Apple's total revenue in FY2025 stood at $416.2B.
+Note: fiscal years end in Sept (Apple), June (Microsoft) and Dec (Tesla), so 'FY2025' covers slightly different months for each company.
+Tip: ask 'how has total revenue changed?' to see the trend.
+
+[PASS] You: 'How has net income changed over the last year?'
+       Bot: Microsoft: net income increased 15.5% from $88.1B (FY2024) to $101.8B (FY2025).
+Tesla: net income decreased 46.8% from $7.1B (FY2024) to $3.8B (FY2025).
+Apple: net income increased 19.5% from $93.7B (FY2024) to $112.0B (FY2025).
+Tip: try 'compare the companies by net income'.
+
+[PASS] You: "What is Tesla's profit margin?"
+       Bot: Tesla's net profit margin in FY2025 was 4.0% (it keeps about $4 of every $100 of sales as profit).
+Tip: ask 'give me a financial health summary of Tesla'.
+
+[PASS] You: 'Compare the companies by total assets'
+       Bot: Ranking by total assets, FY2025:
+  1. Microsoft: $619.0B
+  2. Apple: $359.2B
+  3. Tesla: $137.8B
+Microsoft is highest; Tesla is lowest.
+Note: fiscal years end in Sept (Apple), June (Microsoft) and Dec (Tesla), so 'FY2025' covers slightly different months for each company.
+
+[PASS] You: 'Give me a financial health summary of Apple'
+       Bot: Apple - FY2025 snapshot
+  Revenue: $416.2B (+6.4% YoY)
+  Net income: $112.0B (+19.5% YoY), net margin 26.9%
+  Operating cash flow: $111.5B
+  Liabilities are 79% of assets (high leverage)
+
+[PASS] You: 'Apple revenue in 2023'
+       Bot: Apple's total revenue in FY2023 stood at $383.3B.
+Tip: ask 'how has total revenue changed?' to see the trend.
+
+[PASS] You: "What are Microsoft's liabilities?"
+       Bot: Microsoft's total liabilities in FY2025 stood at $275.5B.
+Tip: ask 'how has total liabilities changed?' to see the trend.
+
+[PASS] You: 'Which company has the highest operating cash flow?'
+       Bot: Ranking by operating cash flow, FY2025:
+  1. Microsoft: $136.2B
+  2. Apple: $111.5B
+  3. Tesla: $14.7B
+Microsoft is highest; Tesla is lowest.
+Note: fiscal years end in Sept (Apple), June (Microsoft) and Dec (Tesla), so 'FY2025' covers slightly different months for each company.
+
+[PASS] You: 'What about Tesla?'
+       Bot: Tesla's operating cash flow in FY2025 stood at $14.7B.
+Tip: ask 'how has operating cash flow changed?' to see the trend.
+
+[PASS] You: 'Tesla net income growth in 2024'
+       Bot: Tesla: net income decreased 52.5% from $15.0B (FY2023) to $7.1B (FY2024).
+Tip: try 'compare the companies by net income'.
+
+[PASS] You: "What's the weather today?"
+       Bot: Sorry, I didn't understand that. I can answer questions about revenue, net income, profit margin, assets, liabilities, cash flow, growth and comparisons for Microsoft, Tesla and Apple. Type 'help' for example questions.
+
+[PASS] You: ''
+       Bot: Please type a question, or 'help' to see what I can answer.
+
+[PASS] You: 'help'
+       Bot: I can answer questions about Microsoft, Tesla and Apple (FY2023-FY2025). Try:
+  1. What is the total revenue?
+  2. How has net income changed over the last year?
+  3. What is Tesla's profit margin?
+  4. Compare the companies by total assets
+  5. Give me a financial health summary of Apple
+You can also ask about total assets, liabilities, or operating cash flow,
+name a year (e.g. "Apple revenue in 2023"), or ask a follow-up like "what about Microsoft?".
+Type 'help' to see this again or 'quit' to exit.
+
+RESULT: 13/13 tests passed

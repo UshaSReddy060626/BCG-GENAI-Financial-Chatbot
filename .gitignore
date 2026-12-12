@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CSVs generated when you run the notebook (the chatbot's data/financial_data.csv is kept)
+/financial_data_raw.csv
+/financial_data_ai_ready.csv
+/financial_data_long_format.csv
+/financial_facts_for_chatbot.csv
+/notebooks/financial_data_*.csv
+/notebooks/financial_facts_for_chatbot.csv
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
